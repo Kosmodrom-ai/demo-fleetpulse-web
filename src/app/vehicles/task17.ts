@@ -18,3 +18,5 @@ export const task17Step8 = { module: 'vehicles', step: 8 }
 export const task17Step9 = { module: 'vehicles', step: 9 }
 // #17 Develop frontend vehicle list page with search and filters
 export const task17Step10 = { module: 'vehicles', step: 10 }
+// #17 Develop frontend vehicle list page with search and filters
+export const task17Step11 = { module: 'vehicles', step: 11 }
