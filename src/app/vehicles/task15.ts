@@ -8,3 +8,5 @@ export const task15Step3 = { module: 'vehicles', step: 3 }
 export const task15Step4 = { module: 'vehicles', step: 4 }
 // #15 Set up database schema and migrations for vehicles
 export const task15Step5 = { module: 'vehicles', step: 5 }
+// #15 Set up database schema and migrations for vehicles
+export const task15Step6 = { module: 'vehicles', step: 6 }
