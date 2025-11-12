@@ -6,3 +6,5 @@ export const task239Step2 = { module: 'tracking', step: 2 }
 export const task239Step3 = { module: 'tracking', step: 3 }
 // #239 Develop Trip Detail view frontend
 export const task239Step4 = { module: 'tracking', step: 4 }
+// #239 Develop Trip Detail view frontend
+export const task239Step5 = { module: 'tracking', step: 5 }
