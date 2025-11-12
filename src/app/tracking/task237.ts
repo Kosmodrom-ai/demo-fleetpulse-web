@@ -12,3 +12,5 @@ export const task237Step5 = { module: 'tracking', step: 5 }
 export const task237Step6 = { module: 'tracking', step: 6 }
 // #237 Implement API endpoint for trip details
 export const task237Step7 = { module: 'tracking', step: 7 }
+// #237 Implement API endpoint for trip details
+export const task237Step8 = { module: 'tracking', step: 8 }
