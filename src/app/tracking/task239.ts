@@ -28,3 +28,5 @@ export const task239Step13 = { module: 'tracking', step: 13 }
 export const task239Step14 = { module: 'tracking', step: 14 }
 // #239 Develop Trip Detail view frontend
 export const task239Step15 = { module: 'tracking', step: 15 }
+// #239 Develop Trip Detail view frontend
+export const task239Step16 = { module: 'tracking', step: 16 }
