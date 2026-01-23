@@ -6,3 +6,5 @@ export const task579Step2 = { module: 'tracking', step: 2 }
 export const task579Step3 = { module: 'tracking', step: 3 }
 // #579 Implement backend service for geofence event processing
 export const task579Step4 = { module: 'tracking', step: 4 }
+// #579 Implement backend service for geofence event processing
+export const task579Step5 = { module: 'tracking', step: 5 }
