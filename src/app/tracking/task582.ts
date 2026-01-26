@@ -14,3 +14,5 @@ export const task582Step6 = { module: 'tracking', step: 6 }
 export const task582Step7 = { module: 'tracking', step: 7 }
 // #582 Add geofence events report
 export const task582Step8 = { module: 'tracking', step: 8 }
+// #582 Add geofence events report
+export const task582Step9 = { module: 'tracking', step: 9 }
