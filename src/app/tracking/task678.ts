@@ -4,3 +4,5 @@ export const task678Step1 = { module: 'tracking', step: 1 }
 export const task678Step2 = { module: 'tracking', step: 2 }
 // #678 Develop trip timeline with stops
 export const task678Step3 = { module: 'tracking', step: 3 }
+// #678 Develop trip timeline with stops
+export const task678Step4 = { module: 'tracking', step: 4 }
