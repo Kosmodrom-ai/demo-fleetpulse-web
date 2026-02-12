@@ -1,2 +1,4 @@
 // #681 Set up staging environment for stop detection testing
 export const task681Step1 = { module: 'tracking', step: 1 }
+// #681 Set up staging environment for stop detection testing
+export const task681Step2 = { module: 'tracking', step: 2 }
