@@ -16,3 +16,5 @@ export const task580Step7 = { module: 'tracking', step: 7 }
 export const task580Step8 = { module: 'tracking', step: 8 }
 // #580 Implement frontend for geofence management
 export const task580Step9 = { module: 'tracking', step: 9 }
+// #580 Implement frontend for geofence management
+export const task580Step10 = { module: 'tracking', step: 10 }
