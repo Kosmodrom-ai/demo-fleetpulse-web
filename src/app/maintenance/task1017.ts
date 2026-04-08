@@ -1,2 +1,4 @@
 // #1017 Develop frontend for plans list and detail
 export const task1017Step1 = { module: 'maintenance', step: 1 }
+// #1017 Develop frontend for plans list and detail
+export const task1017Step2 = { module: 'maintenance', step: 2 }
