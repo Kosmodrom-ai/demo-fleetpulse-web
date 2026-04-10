@@ -26,3 +26,5 @@ export const task867Step12 = { module: 'drivers', step: 12 }
 export const task867Step13 = { module: 'drivers', step: 13 }
 // #867 Implement frontend assignments page
 export const task867Step14 = { module: 'drivers', step: 14 }
+// #867 Implement frontend assignments page
+export const task867Step15 = { module: 'drivers', step: 15 }
