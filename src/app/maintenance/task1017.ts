@@ -4,3 +4,5 @@ export const task1017Step1 = { module: 'maintenance', step: 1 }
 export const task1017Step2 = { module: 'maintenance', step: 2 }
 // #1017 Develop frontend for plans list and detail
 export const task1017Step3 = { module: 'maintenance', step: 3 }
+// #1017 Develop frontend for plans list and detail
+export const task1017Step4 = { module: 'maintenance', step: 4 }
