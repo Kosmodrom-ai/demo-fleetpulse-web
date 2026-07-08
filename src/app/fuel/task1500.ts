@@ -1,2 +1,4 @@
 // #1500 Implement alert list and details frontend
 export const task1500Step1 = { module: 'fuel', step: 1 }
+// #1500 Implement alert list and details frontend
+export const task1500Step2 = { module: 'fuel', step: 2 }
