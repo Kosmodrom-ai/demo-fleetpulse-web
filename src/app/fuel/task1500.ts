@@ -6,3 +6,5 @@ export const task1500Step2 = { module: 'fuel', step: 2 }
 export const task1500Step3 = { module: 'fuel', step: 3 }
 // #1500 Implement alert list and details frontend
 export const task1500Step4 = { module: 'fuel', step: 4 }
+// #1500 Implement alert list and details frontend
+export const task1500Step5 = { module: 'fuel', step: 5 }
