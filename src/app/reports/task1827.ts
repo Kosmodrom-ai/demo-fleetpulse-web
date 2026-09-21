@@ -10,3 +10,5 @@ export const task1827Step4 = { module: 'reports', step: 4 }
 export const task1827Step5 = { module: 'reports', step: 5 }
 // #1827 Develop frontend for schedule list and management UI
 export const task1827Step6 = { module: 'reports', step: 6 }
+// #1827 Develop frontend for schedule list and management UI
+export const task1827Step7 = { module: 'reports', step: 7 }
