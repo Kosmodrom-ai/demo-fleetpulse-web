@@ -14,3 +14,5 @@ export const task1975Step6 = { module: 'drivers', step: 6 }
 export const task1975Step7 = { module: 'drivers', step: 7 }
 // #1975 Implement weight configuration UI
 export const task1975Step8 = { module: 'drivers', step: 8 }
+// #1975 Implement weight configuration UI
+export const task1975Step9 = { module: 'drivers', step: 9 }
