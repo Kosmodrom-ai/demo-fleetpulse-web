@@ -8,3 +8,5 @@ export const task1659Step3 = { module: 'reports', step: 3 }
 export const task1659Step4 = { module: 'reports', step: 4 }
 // #1659 Set up monitoring and alerting for report generation
 export const task1659Step5 = { module: 'reports', step: 5 }
+// #1659 Set up monitoring and alerting for report generation
+export const task1659Step6 = { module: 'reports', step: 6 }
