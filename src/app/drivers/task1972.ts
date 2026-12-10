@@ -20,3 +20,5 @@ export const task1972Step9 = { module: 'drivers', step: 9 }
 export const task1972Step10 = { module: 'drivers', step: 10 }
 // #1972 Set up event collection pipeline for behaviour events
 export const task1972Step11 = { module: 'drivers', step: 11 }
+// #1972 Set up event collection pipeline for behaviour events
+export const task1972Step12 = { module: 'drivers', step: 12 }
