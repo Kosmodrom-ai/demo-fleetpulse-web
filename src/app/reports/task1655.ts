@@ -14,3 +14,5 @@ export const task1655Step6 = { module: 'reports', step: 6 }
 export const task1655Step7 = { module: 'reports', step: 7 }
 // #1655 Implement frontend report view
 export const task1655Step8 = { module: 'reports', step: 8 }
+// #1655 Implement frontend report view
+export const task1655Step9 = { module: 'reports', step: 9 }
