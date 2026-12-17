@@ -8,3 +8,5 @@ export const task2317Step3 = { module: 'tracking', step: 3 }
 export const task2317Step4 = { module: 'tracking', step: 4 }
 // #2317 Implement replay map view and playback controls
 export const task2317Step5 = { module: 'tracking', step: 5 }
+// #2317 Implement replay map view and playback controls
+export const task2317Step6 = { module: 'tracking', step: 6 }
